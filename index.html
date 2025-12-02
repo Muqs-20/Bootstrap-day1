@@ -4,8 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Day 1 in bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+<div class="container  my-4">
+    <h1 class="text-center text-primary bg-light mb-4">Bootstrap 5 - Containers, Text & List Utilities </h1>
+</div>
+<!--Fixed Container-->
+<div class="container mb-5">
+    <h3 class="mb-3">Fixed Container </h3>
+    <p class="lead">This is a lead paragraph. It stands out from regular text using the lead class.</p>
+    <p class="text-start">Left aligned text using text-start</p>
+    <p class="text-center">Center aligned text using text-center</p>
+    <p class="text-end">Right aligned text using text-end</p>
+    <p class="text-break">Removes the default list-style and left margin on list items  This class only applies to immediate children list items (to remove the default list-style from any nested lists, apply this class to any nested lists as well) </p>
+    <p class="text-nowrap">No wrap text. No wrap text. No wrap text. No wrap text</p>
+    <p class="text-lowercase">THIS TEXT IS LOWERCASED</p>
+    <p class="text-uppercase">this text is uppercased</p>
+    <p class="capitalize">this text is capitalized properly</p>
+    <p class="initialism"> <abbr title="Hypertext Markup Language">HTML</abbr> is used for web pages.</p>
+  <!--Fluid Container with Lists-->
+  <div class="container-fluid mb-4 ">
+    <h3 class="mb-3">FLuid Container with Lists</h3>
+    <ul class="list-unstyled">
+        <li> Unstyled List item</li>
+        <li> Unstyled List item</li>
+        <li> Unstyled List item</li>
+    </ul>
+    <ul class="list-inline">
+        <li class="list-inline-item bg-primary text-white p-2 m-1 rounded">Inline 1</li>
+        <li class="list-inline-item bg-success text-white p-2 m-1 rounded">Inline 2</li>
+        <li class="list-inline-item bg-danger text-white p-2 m-1 rounded">Inline 3</li>
+    </ul>
+  </div>
+<div class="container container-sm container-md container-lg mb-5">
+    <h3 class="mb-3"> Responsive Container</h3>
+<div class="row">
+    <div class="col box box-primary m-3 "> Responsive Col 1</div>
+     <div class="col box box-primary  m-3"> Responsive Col 2</div>
+      <div class="col box box-primary  m-3"> Responsive Col 3</div>
+</div>
+</div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
+<script src="script.js"></script>
 </body>
 </html>
